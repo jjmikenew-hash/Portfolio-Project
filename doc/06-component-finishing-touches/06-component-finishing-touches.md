@@ -307,18 +307,27 @@ Take some time to fill them out honestly.
 > complete the portfolio project, how much better (or worse) do you think you
 > understand software development and why?
 
-<!-- TODO: discuss -->
+I think I understand software development much more after completing this project. Prior to this, the work we did started with a pre-existing skeleton. This is the first time I am actually developing a software component from scratch—true software development. Prior to this experience, I've quite literally just been filling out bodies for methods. I don't
+believe that that is true software development. I am truly so glad I took the time to do this portfolio project, because I
+have a software engineering internship lined up for next summer and this is more aligned to real world software development. Prior to this project I felt like a complete larper because I haven't actually developed and just have filled out bodies for methods I already had skeletons for. Having done this, I am more confident in my capabilities and worth as a developer.
 
 > Also, did the portfolio project surface any gaps in your own knowledge of
 > software development. If so, what are those gaps and how did you address them?
 
-<!-- TODO: discuss -->
+The portfolio project showed me I don't know how to write good JavaDoc comments and it helped
+me learn the common methods (those being equals(), toString(), and hashCode()). Similar to the question above,
+I mentioned how we always have had the skeleton for the methods simply handed to us and with that comes the JavaDoc.
+I really have had no experience whatsoever writing JavaDoc comments. I had to do a good amount of research and look through all the labs, homeworks, and projects we've done across the semester to specifically
+examine the JavaDocs there so I could map out my own. Overcoming that was really the hardest part of this project for me since I am in control of this component and everyone who uses it will rely on my JavaDoc to understand how the project works. It's hard to convey that using discipline practices vs just being thrown into the deep end. These common methods I actually didn't know I needed, and I was completely unaware of how important they were until Professor Grifski commented
+on my original submission that I was missing them. Looking back I feel like it was quite idiotic of me to not think I would need at least an equals method. How am I, or the user, to know whether two different teams/objects are considered equal. Actually, it was hard coming up what qualified as "equal". In a traditional equals method it would be if the players matched all the players from the other team, but here that can't work since this component matches a Fantasy Basketball Roster. One player can't have Jalen Brunson on their team while another player also has Jalen Brunson on their team. I decided that two teams are equal if the roster size matches each other, they don't share ANY players, if one is null, and one isn't an instance of the FantasyBasketball component.
 
 > Finally, as a part of completing the portfolio project, to what extent has
 > your perspective of software development changed, if at all? In other words,
 > is software development something you still enjoy? If not, why not?
 
-<!-- TODO: discuss -->
+My view on software development has changed a lot from this experience. If I am being 100% honest,
+I have not enjoyed a few of the homeworks, and projects in this course purely because they felt rigid and too scripted, forcing me to follow one specific path. I really really enjoy solving puzzles.
+Solving puzzles is actually one of the main reasons I chose to study Computer Science because in my view, everything is a puzzle in Computer Science. I enjoy the ambiguity and the unknown, having to critically think to get to where I want to get. The reason why I haven't enjoyed some of the work is because some of that work really kind of forces you to think in a certain way, I believe it was Project #6 in particular that was really frustrating to me. Throughout Software 1 and a certain amount of time in this course, I truly thought software development was forcing you to think in one way, limiting your ability to chose how to approach a task, which was a bit upsetting to me. I like to get creative with things and this project gave me full reigns to do what I want to do which was awesome. This project has really pumped me up for this upcoming summer because I really wish I can keep doing stuff like this and having a full Software Engineering internship I hope will allow me to do something similar to this.
 
 > One of the challenges of completing the portfolio project is picking up a lot
 > of skills on your own. Some of these skills are, of course, software skills.
@@ -326,29 +335,29 @@ Take some time to fill them out honestly.
 > this process. Therefore, the first question is what skills did you pick up
 > through this process?
 
-<!-- TODO: discuss -->
+This is a followup answer from Question 2 but one of the biggest skills I think I've at least started to pick up on through this project is JavaDoc. I don't want to repeat my response but the gist is that I haven't been exposed to writing my own JavaDoc before and this is the first time I've ever done it. It was a process to grasp that (I still definitely don't have a full grasp on). Another one I would say is writing interfaces, we've already had to do this throughout the course but I think it would be improper to not mention that definitely have a better grasp on it now than I did before the project.
 
 > The follow-up question is: could you rephrase these skills you picked up
 > as bullet points that you could put on a resume? Try it below.
 
-<!-- TODO: discuss -->
+- Established a proper kernal interface loaded with proper Client contracts and JavaDoc comments that allowed the IT team to establish a Warehouse Management System, cutting shipping costs in half.
+
+Recycled from my own resume^
 
 > Next, how has working on this project affected your career trajectory?
 > In other words, do you now hate the topic you picked? Or, are you even more
 > interested in it? Both outcomes are valuable to your personal development.
 
-<!-- TODO: discuss -->
+I've mentioned this in prior answers, but I am truly stoked now for my internship because of this project. I loved being in control, designing something I'm actually interested in, and being able to do what I want to do with it completely. I still like the topic I picked as it is something personally relevant to me. My friends and I do fantasy leagues for Basketball and Football every year and I saw a Fantasy Football component listed on Professor Grifskis website when looking for ideas so I figured I'll do a Fantasy Basketball one. Something I wish I could add/fix is the trade method. Right now its literally only able to do one to one trades and if I'm being completely honest with myself, that would really suck if I was actually playing this league so I would change it so there could have multiple players in a trade but I couldn't figure out how to implement that. I'm sure with enough research I'd figure it out. I wouldn't say I'm more interested in Fantasy Basketball now since its something me and my friends do every year but it is really cool to make essentially my own working program for a fantasy league if I wanted to make one.
 
 > Finally, consider the skills you've picked up and your current career
 > trajectory. What are some things you could do to continue on your
 > career trajectory? Also, who are some mentors you could contact to help
 > you stay on your path?
 
-<!-- TODO: discuss -->
+I think something I could do to continue my career trajectory is continue to develop more components like this. I don't know if I want to do Software Engineering in the future, I'm really hesitant with AI, but the beauty of Computer Science is that it is such a broad and vast field. You know when I tell people when meeting them for the first time I am a Computer Science major, almost 70-80% of the time they directly tell me, "Oh your job is gonna get replaced by AI". While I do agree its unrealistic to sit here and say that some jobs won't be affected by this rise of AI, I feel like that rise will just give a rise to more jobs. Cybersecurity is a great example, seeing as how AI hacked into the NSA a few months ago. Cybersecurity will be huge in my eyes because of the threats these big corporations are causing by their distorted reality and thirst for dollar signs. I'm still early on in the sequence of the major so I don't have a full trajectory yet but I am heavily interested in Cybersecurity since that is where I see the safest place to be in the next 10-20 years as of right now at least. Designing more components like this one, while unrelated to Cybersecurity, will increase my ability to critically think and develop and that is the best thing I can do as of right now while I wait to take more classes and learn more about the Computer Science discipline. Some mentors who could help me stay on track will be my peers and instructors. I'm so glad Professor Grifski emphasized community while teaching his class becuase I don't want my life to be sitting behind a computer rotting into a hunchback and that was some of the vibes I was getting prior to this class if I'm being completley honest.
 
 ### Changelog
-
-<!-- TODO: update CHANGELOG then delete this comment -->
 
 At the end of every assignment, you should update the
 [CHANGELOG.md](../../CHANGELOG.md) file found in the root of the project folder.
@@ -373,7 +382,6 @@ the following form: YYYY.0M.0D.
 ### Updated
 
 - Changed design to include ...
-
 ```
 
 Here `YYYY.MM.DD` would be the date of your submission, such as 2024.04.21.
