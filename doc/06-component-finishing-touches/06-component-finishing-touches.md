@@ -50,8 +50,6 @@ course, but just knowing about them could set you up for long term success.
 
 ## Assignment Checklist
 
-<!-- TODO: browse the checklist then delete this comment -->
-
 To be sure you have completed everything on this assignment, we have littered
 this document with TODO comments. You can browse all of them in VSCode by
 opening the TODOs window from the sidebar. The icon looks like a tree and will
@@ -140,8 +138,6 @@ merges, you will need to pull the changes from main into your current branch
 to see them. If you don't like this workflow, you may try following the
 rebase strategies described [here](https://stackoverflow.com/questions/35790561/working-while-waiting-for-pending-pr)
 and [here](https://stackoverflow.com/questions/18021888/continue-working-on-a-git-branch-after-making-a-pull-request).
-
-<!-- TODO: make a new branch from main then delete this comment -->
 
 ## Assignment Tasks
 
@@ -355,7 +351,7 @@ I've mentioned this in prior answers, but I am truly stoked now for my internshi
 > career trajectory? Also, who are some mentors you could contact to help
 > you stay on your path?
 
-I think something I could do to continue my career trajectory is continue to develop more components like this. I don't know if I want to do Software Engineering in the future, I'm really hesitant with AI, but the beauty of Computer Science is that it is such a broad and vast field. You know when I tell people when meeting them for the first time I am a Computer Science major, almost 70-80% of the time they directly tell me, "Oh your job is gonna get replaced by AI". While I do agree its unrealistic to sit here and say that some jobs won't be affected by this rise of AI, I feel like that rise will just give a rise to more jobs. Cybersecurity is a great example, seeing as how AI hacked into the NSA a few months ago. Cybersecurity will be huge in my eyes because of the threats these big corporations are causing by their distorted reality and thirst for dollar signs. I'm still early on in the sequence of the major so I don't have a full trajectory yet but I am heavily interested in Cybersecurity since that is where I see the safest place to be in the next 10-20 years as of right now at least. Designing more components like this one, while unrelated to Cybersecurity, will increase my ability to critically think and develop and that is the best thing I can do as of right now while I wait to take more classes and learn more about the Computer Science discipline. Some mentors who could help me stay on track will be my peers and instructors. I'm so glad Professor Grifski emphasized community while teaching his class becuase I don't want my life to be sitting behind a computer rotting into a hunchback and that was some of the vibes I was getting prior to this class if I'm being completley honest.
+I think something I could do to continue my career trajectory is continue to develop more components like this. I don't know if I want to do Software Engineering in the future, I'm really hesitant with AI, but the beauty of Computer Science is that it is such a broad and vast field. You know when I tell people when meeting them for the first time I am a Computer Science major, almost 70-80% of the time they directly tell me, "Oh your job is gonna get replaced by AI". While I do agree its unrealistic to sit here and say that jobs won't be affected by this rise of AI, I feel like that rise will just give a rise to more jobs. Cybersecurity is a great example, seeing as how AI hacked into the NSA a few months ago and the NSA warned last week that companies need to move up their deadlines to develop quantum safe cryptography strategies. Cybersecurity will be huge in my eyes because of the threat of AI fueled hacking attempts where companies need to get out in front of threats moving at machine speed. And if you think about how speed will be redefined once quantum computing goes mainstream, there will be enormous focus and job opportunities around the intersection of Cybersecurity, AI and Quantum. I'm still early on in the sequence of the major so I don't have a full trajectory yet but I am heavily interested in Cybersecurity since that is where I see the most critical needs for the next 10-20 years as of right now at least. Designing more components like this one, while unrelated to Cybersecurity, will increase my ability to critically think and develop and that is the best thing I can do as of right now while I wait to take more classes and learn more about the Computer Science discipline. Some mentors who could help me stay on track will be my peers and instructors. I'm so glad Professor Grifski emphasized community while teaching his class because I don't want my life to be sitting behind a screen rotting into a hunchback doing repetitive coding tasks and that was some of the vibes I was getting prior to this class if I'm being completley honest.
 
 ### Changelog
 
